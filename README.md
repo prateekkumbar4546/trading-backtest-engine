@@ -35,7 +35,13 @@ out-of-sample folds separately, and publishes the scoreboard even when
 Nothing here justifies live money. Two momentum variants are
 paper-forward tracked under pre-declared kill criteria
 ([`research/paper_forward.md`](research/paper_forward.md)); everything
-else is published as a negative result.
+else is published as a negative result. Paper-forward scoreboard as of
+2026-12-20: PF1 (US momentum top-3: MSFT, META, PG) and PF2 (ETF
+momentum top-5: SPY, QQQ, IWM, VTI, EFA) were both seeded at the
+2026-12-18 close at 99,900 after the 10 bps entry cost, against
+100,000 for their equal-weight benchmarks (-0.10% vs 0.00%). No
+trading day has elapsed since seeding (weekend), so that gap is the
+entry cost only; the first real mark is the 2026-12-21 close.
 
 ## 30-second quickstart (offline, no installs)
 
