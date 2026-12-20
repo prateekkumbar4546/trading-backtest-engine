@@ -20,5 +20,7 @@ jobs:
         run: pip install -r requirements.txt
       - name: Unit tests (synthetic data, offline)
         run: python tests/test_walkforward.py
+      - name: Fetch CLI tests (offline, no downloads)
+        run: python tests/test_fetch_data.py
       - name: Offline example smoke run
         run: python examples/offline_demo.py
