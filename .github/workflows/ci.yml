@@ -22,5 +22,7 @@ jobs:
         run: python tests/test_walkforward.py
       - name: Fetch CLI tests (offline, no downloads)
         run: python tests/test_fetch_data.py
+      - name: README tables match committed summary
+        run: python tests/test_readme_tables.py
       - name: Offline example smoke run
         run: python examples/offline_demo.py

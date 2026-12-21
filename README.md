@@ -67,7 +67,7 @@ Unit tests (synthetic data, need numpy/pandas):
 
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
-.venv/bin/python tests/test_walkforward.py   # 11/11 passed
+.venv/bin/python tests/test_walkforward.py   # 15/15 passed
 ```
 
 ## Results: walk-forward headline numbers
@@ -195,6 +195,7 @@ engine overwrites its `results/` summaries and writes large
 | `bnf/backtest.py` | 4-rule risk overlay: 50% deploy cap, 2% daily loss budget, sizing from the daily budget, 1:3 stop/target |
 | `bnf/engine.py`, `bnf/mean_reversion.py` | Controlled follow-ups with in-sample vs out-of-sample splits |
 | `tests/test_walkforward.py` | Unit tests on synthetic data (no market data needed) |
+| `scripts/readme_tables.py` | Regenerates the tables above from the committed summary JSON; `--check` (run in CI) fails if the README drifts from that evidence |
 | `fetch_data.py` | Downloads the Yahoo Finance daily OHLC the engines expect |
 | `data/sample.csv` | Tiny **synthetic** format sample, not market data, not usable for results |
 
@@ -225,8 +226,6 @@ engine overwrites its `results/` summaries and writes large
 - Dividend-adjusted closes so the benchmark stops being understated.
 - A point-in-time universe (or at least a delisted-names sensitivity
   check) to bound survivorship bias.
-- IS/OOS summary table generated from the committed JSON, so the README
-  can never drift from the evidence.
 
 ## Contributing
 
