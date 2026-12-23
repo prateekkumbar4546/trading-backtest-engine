@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "Trading Backtest Engine"
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+  - family-names: Kumbar
+    given-names: Prateek Kumar
+abstract: "Paper-only backtesting research with in-sample and out-of-sample splits. Not financial advice; no live orders."
+version: 0.1.0
+repository-code: "https://github.com/prateekkumbar4546/trading-backtest-engine"
+url: "https://github.com/prateekkumbar4546/trading-backtest-engine"
+license: MIT

@@ -236,6 +236,20 @@ before running, in-sample and out-of-sample reported separately,
 benchmarked against buy-and-hold, and the result published even if it
 loses.
 
+## Citation
+
+If you use this software, please cite it:
+
+```bibtex
+@software{tradingbacktestengine2026,
+  author = {Kumbar, Prateek Kumar},
+  title = {Trading Backtest Engine},
+  version = {0.1.0},
+  year = {2026},
+  url = {https://github.com/prateekkumbar4546/trading-backtest-engine}
+}
+```
+
 ## License
 
 MIT, see [LICENSE](LICENSE). Market data remains subject to its
