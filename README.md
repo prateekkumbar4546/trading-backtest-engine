@@ -1,4 +1,4 @@
-# Trading Backtest Engine
+# Trading Backtest Engine: honest paper-only backtests vs buy-and-hold
 
 
 **Paper-only research. Not financial advice. No live orders, no real
