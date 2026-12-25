@@ -19,26 +19,23 @@ parameters and kill criteria, BEFORE its first signal date.
 
 ## Scoreboard
 
-Updated 2026-12-20. Paper only, no live orders.
+Updated 2026-12-25. Paper only, no live orders.
 
 | ID | Holdings (signal 2026-12-18) | Paper equity | Benchmark equity | Cumulative | Benchmark cumulative | Gap |
 |---|---|---:|---:|---:|---:|---:|
-| PF1 | MSFT, META, PG (1/3 each) | 99,900 | 100,000 | -0.10% | 0.00% | -0.10 pp |
-| PF2 | SPY, QQQ, IWM, VTI, EFA (1/5 each) | 99,900 | 100,000 | -0.10% | 0.00% | -0.10 pp |
+| PF1 | MSFT, META, PG (1/3 each) | 102,530.54 | 102,569.72 | +2.53% | +2.57% | -0.04 pp |
+| PF2 | SPY, QQQ, IWM, VTI, EFA (1/5 each) | 101,312.49 | 100,953.34 | +1.31% | +0.95% | +0.36 pp |
 
-Status, plainly: both trackers were seeded at the 2026-12-18 close
-with the 10 bps entry cost charged (turnover 1.0, cost 100 on 100,000),
-and no trading day has elapsed since. 2026-12-19 and 2026-12-20 are a
-weekend; a Yahoo Finance check on 2026-12-20 returned 2026-12-18 as
-the latest close for every holding (MSFT 452.15, META 712.46,
-PG 174.28, SPY 727.39, QQQ 677.90, IWM 266.81, VTI 359.80,
-EFA 97.66), matching the local data files exactly. So there is no new
-mark to report and no weekly row was appended: equity is unchanged,
-max drawdown since start is 0.10% (the entry cost) against 0.00% for
-the benchmarks, and neither kill criterion is anywhere near triggered.
-The first real mark is the 2026-12-21 close; holdings only change at
-the month-end signal. A -0.10 pp gap after zero trading days is the
-cost model working as declared, not a result.
+Status, plainly: marked to the 2026-12-24 close (2026-12-25 is a
+market holiday), four trading days after seeding at the 2026-12-18
+close with the 10 bps entry cost charged. Holdings are unchanged;
+monthly strategies only change at the month-end signal. PF1 trails its
+equal-weight benchmark by 0.04 pp, roughly the entry cost not yet
+earned back. PF2 leads by 0.36 pp. Max drawdown since seed: PF1
+0.10% (the entry cost; equity rose every day since), PF2 0.54% vs
+benchmark 0.42%. Neither kill criterion is anywhere near triggered.
+Four trading days is noise, not evidence of edge; the pre-declared
+window is 52 weeks. Weekly rows are in `paper_forward_log.csv`.
 
 ## Weekly log
 

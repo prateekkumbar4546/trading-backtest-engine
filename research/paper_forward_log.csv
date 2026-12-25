@@ -1,3 +1,5 @@
 week_ending,strategy,universe,signal_date,holdings,weights,paper_equity,benchmark_equity,weekly_return_pct,benchmark_weekly_return_pct,turnover,cost_bps,notes
 2026-12-18,PF1_mom_top3_126,US,2026-12-18,"MSFT;META;PG","0.3333;0.3333;0.3333",99900,100000,0,0,1.0,10,initial paper position; entry cost charged; next signal at month-end
 2026-12-18,PF2_mom_top5_252,ETF,2026-12-18,"SPY;QQQ;IWM;VTI;EFA","0.2;0.2;0.2;0.2;0.2",99900,100000,0,0,1.0,10,initial paper position; entry cost charged; next signal at month-end
+2026-12-25,PF1_mom_top3_126,US,2026-12-18,"MSFT;META;PG","0.3333;0.3333;0.3333",102530.54,102569.72,2.5305,2.5697,0,10,marked to 2026-12-24 close (Dec 25 market holiday); 4 trading days since seed; holdings unchanged until month-end signal
+2026-12-25,PF2_mom_top5_252,ETF,2026-12-18,"SPY;QQQ;IWM;VTI;EFA","0.2;0.2;0.2;0.2;0.2",101312.49,100953.34,1.3125,0.9533,0,10,marked to 2026-12-24 close (Dec 25 market holiday); 4 trading days since seed; holdings unchanged until month-end signal
